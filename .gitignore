@@ -1,0 +1,7 @@
+# Ignore EEG signal analysis file
+eeg_signal_analysis.py
+
+# Any other files you want to ignore
+__pycache__/
+*.pyc
+.DS_Store
